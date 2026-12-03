@@ -1,13 +1,13 @@
 {
     "name": "Seal Chat",
-    "version": "1.12.1",
-    "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.12.1/SealChat-1.12.1.sealchat",
+    "version": "1.12.2",
+    "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.12.2/SealChat-1.12.2.sealchat",
     "size": "22.0 MB",
-    "sha256": "f6ffc2691787be410666b0cbb888d3d1f6036d37e5b8a3ef8e777ad21697c349",
+    "sha256": "38e7d8a0bbb4b41c833e4b344e2899298a8f86421add3c6b71dc6c6ab8a7ad09",
     "notes": [
-        "See your post-quantum key in Settings → You (or why it is still waiting)",
-        "Contacts with a post-quantum key show a 🛡 in the contact list and chat header, and a box in their details",
-        "Seal Chat Web 1.5.0 shows the same on your phone"
+        "Fixes 1.12.1, which could not start (your Seal Chat ran an older copy instead)",
+        "Post-quantum keys shown in Settings, the contact list, the chat header and contact details",
+        "Seal Chat Web 1.5.0 shows them on your phone"
     ],
     "released": "2026-12-03",
     "web": {
