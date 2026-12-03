@@ -1,14 +1,15 @@
 {
     "name": "Seal Chat",
-    "version": "1.11.0",
-    "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.11.0/SealChat-1.11.0.sealchat",
-    "size": "21.7 MB",
-    "sha256": "c0d4782588aa58a5cb8109de701041afabb190d86221d0cf2c0cc87a3a8de60d",
+    "version": "1.12.0",
+    "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.12.0/SealChat-1.12.0.sealchat",
+    "size": "22.0 MB",
+    "sha256": "1c446557f23355ffa55ee76bab6d3eb20a2f350ee99f108eaeb9115b51b568d2",
     "notes": [
-        "Contacts' Seal IDs show in the chat list and the chat header, with a warning if one was replaced",
-        "Seal Chat Web 1.4.0 shows them on your phone too"
+        "Post-quantum encryption: messages are protected with ML-KEM-768 + X25519 (RFC 9980), so recordings made today stay unreadable even to a future quantum computer",
+        "Your Seal Chat ID does not change; contacts switch over automatically once they update too",
+        "Contact details show which encryption you have with each contact"
     ],
-    "released": "2026-11-11",
+    "released": "2026-12-03",
     "web": {
         "version": "1.4.0",
         "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.11.0/SealChat-Web-1.4.0.zip",
