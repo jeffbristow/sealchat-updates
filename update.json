@@ -1,13 +1,13 @@
 {
     "name": "Seal Chat",
-    "version": "1.12.2",
-    "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.12.2/SealChat-1.12.2.sealchat",
+    "version": "1.13.0",
+    "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.13.0/SealChat-1.13.0.sealchat",
     "size": "22.0 MB",
-    "sha256": "38e7d8a0bbb4b41c833e4b344e2899298a8f86421add3c6b71dc6c6ab8a7ad09",
+    "sha256": "e2fca6825b11fb57c23b6904025adc9aa2a6aab5b5c9c4c2cdbb1f713870ba45",
     "notes": [
-        "Fixes 1.12.1, which could not start (your Seal Chat ran an older copy instead)",
-        "Post-quantum keys shown in Settings, the contact list, the chat header and contact details",
-        "Seal Chat Web 1.5.0 shows them on your phone"
+        "Use your own post-quantum subkey (Settings → You), or keep the one Seal Chat makes for you",
+        "Make a new post-quantum subkey at any time; the old one is retired, older messages still open",
+        "Linked devices all get the change"
     ],
     "released": "2026-12-03",
     "web": {
