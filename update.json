@@ -1,20 +1,20 @@
 {
     "name": "Seal Chat",
-    "version": "1.12.0",
-    "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.12.0/SealChat-1.12.0.sealchat",
+    "version": "1.12.1",
+    "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.12.1/SealChat-1.12.1.sealchat",
     "size": "22.0 MB",
-    "sha256": "1c446557f23355ffa55ee76bab6d3eb20a2f350ee99f108eaeb9115b51b568d2",
+    "sha256": "f6ffc2691787be410666b0cbb888d3d1f6036d37e5b8a3ef8e777ad21697c349",
     "notes": [
-        "Post-quantum encryption: messages are protected with ML-KEM-768 + X25519 (RFC 9980), so recordings made today stay unreadable even to a future quantum computer",
-        "Your Seal Chat ID does not change; contacts switch over automatically once they update too",
-        "Contact details show which encryption you have with each contact"
+        "See your post-quantum key in Settings → You (or why it is still waiting)",
+        "Contacts with a post-quantum key show a 🛡 in the contact list and chat header, and a box in their details",
+        "Seal Chat Web 1.5.0 shows the same on your phone"
     ],
     "released": "2026-12-03",
     "web": {
-        "version": "1.4.0",
-        "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.11.0/SealChat-Web-1.4.0.zip",
-        "size": "375 KB",
-        "sha256": "4f945d015670f1c4cc9a06eccd351cb488f3288866abb79e6e502621e89d7261",
-        "note": "Your contacts' Seal IDs on the phone (needs Seal Chat 1.11.0)"
+        "version": "1.5.0",
+        "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.12.1/SealChat-Web-1.5.0.zip",
+        "size": "374 KB",
+        "sha256": "10ddac119d756ae9d685c0db54ffd1b04b12c1b4ef6cf3330126cdd68d22f251",
+        "note": "Post-quantum encryption shown on your phone (needs Seal Chat 1.12.1)"
     }
 }
