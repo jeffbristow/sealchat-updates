@@ -1,15 +1,15 @@
 {
     "name": "Seal Chat",
-    "version": "1.13.0",
-    "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.13.0/SealChat-1.13.0.sealchat",
+    "version": "1.14.0",
+    "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.14.0/SealChat-1.14.0.sealchat",
     "size": "22.0 MB",
-    "sha256": "e2fca6825b11fb57c23b6904025adc9aa2a6aab5b5c9c4c2cdbb1f713870ba45",
+    "sha256": "f451a9756f66aa347200824ca8db7670f29823b681a4589b07d0b98c8e64013f",
     "notes": [
-        "Use your own post-quantum subkey (Settings → You), or keep the one Seal Chat makes for you",
-        "Make a new post-quantum subkey at any time; the old one is retired, older messages still open",
-        "Linked devices all get the change"
+        "Your Seal ID can show your post-quantum subkey: Settings → Your Seal ID → Update my Seal ID (needs Seal ID 1.6.0)",
+        "One click, signed with your key — no Seal ID password needed",
+        "After changing your post-quantum subkey, Seal Chat offers to update your Seal ID"
     ],
-    "released": "2026-12-03",
+    "released": "2026-12-04",
     "web": {
         "version": "1.5.0",
         "url": "https://raw.githubusercontent.com/jeffbristow/sealchat-updates/main/v1.12.1/SealChat-Web-1.5.0.zip",
